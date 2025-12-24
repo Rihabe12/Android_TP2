@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string-array name="priorite_array">
+        <item>Haute</item>
+        <item>Moyenne</item>
+        <item>Basse</item>
+    </string-array>
+
+</resources>
